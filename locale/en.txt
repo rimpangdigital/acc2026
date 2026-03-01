@@ -1,0 +1,20 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_A9AFD1D5_A7E4_A028_41DF_AAB084512314.label = GS__0587
+panorama_AA79A94D_A7E4_A038_41D9_CE393909968D.label = GS__0589
+panorama_AA759217_A7E4_E028_41C6_87404353B3FE.label = GS__0593
+panorama_AA759B13_A7E4_E028_41E2_9E21E9279895.label = GS__0594
+panorama_AA75C39A_A7E4_E058_41DA_F16AB09625AF.label = GS__0595
+panorama_AA758C21_A7E4_E068_41DD_FCDF3E9964B0.label = GS__0596
+panorama_A895C00C_A7E5_A038_41E2_FB59CF879765.label = GS__1263
+panorama_AA7640E0_A7E5_61E8_41C5_4222AD6B0CD9.label = GS__1265
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Digital Reincarnation
